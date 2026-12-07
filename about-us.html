@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#060913">
+<meta name="theme-color" content="#07080d">
 
 <!-- Primary SEO Meta Tags -->
 <title>About Us – T3T Game Official Information &amp; Support</title>
@@ -80,21 +80,21 @@
 
 <style>
 :root{
-  --bg:#060913;
-  --panel:#101728;
-  --text:#e2e8f0;
-  --muted:#94a3b8;
-  --accent:#38bdf8;
-  --line:#1e293b;
-  --b1:#0284c7;
-  --b2:#0369a1;
-  --bt:#ffffff;
+  --bg:#07080d;
+  --panel:#12141f;
+  --text:#f3f4f6;
+  --muted:#a1a7b8;
+  --accent:#f5c451;
+  --line:#272b3d;
+  --b1:#ffd369;
+  --b2:#e5a92c;
+  --bt:#11131a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
-  background:var(--bg);
+  background:radial-gradient(circle at top,#171926 0%,var(--bg) 55%);
   color:var(--text);
   font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   line-height:1.7;
@@ -103,9 +103,9 @@ header{
   position:sticky;
   top:0;
   z-index:20;
-  background:#060913f0;
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
+  background:#07080df2;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
   padding:12px 18px;
   display:flex;
@@ -120,12 +120,14 @@ header{
   text-decoration:none;
   font-weight:800;
   font-size:20px;
+  letter-spacing:.4px;
 }
 .logo{
   width:38px;
   height:38px;
   border-radius:8px;
   object-fit:contain;
+  border:1px solid rgba(245,196,81,.28);
 }
 nav.top{
   margin-left:auto;
@@ -156,7 +158,7 @@ h1{
   font-size:clamp(26px,4vw,34px);
   line-height:1.25;
   margin:0 0 16px;
-  color:#fff;
+  color:#ffffff;
   font-weight:900;
 }
 h2{
@@ -170,8 +172,9 @@ p{
   color:var(--muted);
   font-size:16px;
 }
+strong{color:#f9fafb}
 .lead{
-  color:#cbd5e1;
+  color:#d1d5db;
   font-size:18px;
   line-height:1.6;
 }
@@ -197,19 +200,23 @@ a:hover{color:#fff}
   border-radius:10px;
   padding:12px 22px;
   font-weight:800;
-  background:linear-gradient(135deg,var(--b1),var(--b2));
+  background:linear-gradient(115deg,var(--b1),var(--b2));
   color:var(--bt);
   text-decoration:none;
-  transition:transform .2s;
+  box-shadow:0 6px 20px rgba(245,196,81,.22);
+  transition:transform .2s,box-shadow .2s;
 }
-.cta:hover{transform:translateY(-2px)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(245,196,81,.32)}
 .card{
-  background:var(--panel);
+  background:linear-gradient(160deg,var(--panel),#0e1019);
   border:1px solid var(--line);
   border-radius:12px;
   padding:16px 18px;
   margin-bottom:14px;
+  transition:border-color .2s,box-shadow .2s;
+  box-shadow:0 6px 18px rgba(0,0,0,.28);
 }
+.card:hover{border-color:rgba(245,196,81,.55)}
 .card strong{
   color:var(--accent);
   display:block;
@@ -221,7 +228,7 @@ a:hover{color:#fff}
   font-size:15px;
 }
 footer{
-  background:#04060d;
+  background:#05060a;
   border-top:1px solid var(--line);
   padding:28px 18px 90px;
 }
@@ -254,15 +261,16 @@ footer nav a:hover{
   left:0;
   right:0;
   bottom:0;
-  background:#090f1ef5;
+  background:#0d0f18f5;
   backdrop-filter:blur(10px);
   -webkit-backdrop-filter:blur(10px);
-  border-top:1px solid var(--line);
+  border-top:1px solid rgba(245,196,81,.25);
   display:flex;
   justify-content:space-between;
   align-items:center;
   padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));
   z-index:30;
+  box-shadow:0 -8px 24px rgba(0,0,0,.45);
 }
 .bar small{
   font-size:12px;
@@ -276,8 +284,9 @@ footer nav a:hover{
   font-weight:800;
   font-size:14px;
   text-decoration:none;
-  background:linear-gradient(135deg,var(--b1),var(--b2));
+  background:linear-gradient(115deg,var(--b1),var(--b2));
   color:var(--bt);
+  box-shadow:0 4px 14px rgba(245,196,81,.24);
 }
 </style>
 </head>
@@ -325,7 +334,7 @@ footer nav a:hover{
     
     <div class="cta-group">
       <a class="cta" href="https://3t3win.com?inviteCode=CDTXHUN&from=app" target="_blank" rel="sponsored noopener noreferrer">Download T3T App</a>
-      <a class="cta" href="https://share.in7v5.com/share/agent/AA6JXC91" target="_blank" rel="sponsored noopener noreferrer" style="background:linear-gradient(135deg,#2ecc71,#27ae60);color:#fff">Download in7game</a>
+      <a class="cta" href="https://share.in7v5.com/share/agent/AA6JXC91" target="_blank" rel="sponsored noopener noreferrer" style="background:linear-gradient(135deg,#10b981,#059669);color:#fff;box-shadow:0 6px 18px rgba(16,185,129,.22)">Download in7game</a>
     </div>
   </section>
 
@@ -386,7 +395,7 @@ footer nav a:hover{
   <div class="row">
     <div>
       <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
-        <img src="/logo.png" alt="T3T Logo" width="28" height="28" style="border-radius:6px">
+        <img src="/logo.png" alt="T3T Logo" width="28" height="28" style="border-radius:6px;border:1px solid rgba(245,196,81,.28)">
         <b style="color:var(--accent);font-size:18px">T3T</b>
       </div>
       <p>t3t.co.in is an informational portal and APK download guide for T3T Game and in7game on Android devices.</p>
